@@ -128,9 +128,7 @@ I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrunalZinzuvadiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1530" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrunalZinzuvadiya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1530" alt="Top languages"/>
-</p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrunalZinzuvadiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1530" alt="GitHub stats"/></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=KrunalZinzuvadiya&theme=tokyonight&hide_border=true&background=0d1530" alt="GitHub streak"/>
