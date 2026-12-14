@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Krunal Zinzuvadiya - AI/ML Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1a"/>
+      <stop offset="0.55" stop-color="#0d1530"/>
+      <stop offset="1" stop-color="#101d3f"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4">
+        <animate attributeName="stop-color" values="#5eead4;#60a5fa;#a78bfa;#5eead4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#60a5fa">
+        <animate attributeName="stop-color" values="#60a5fa;#a78bfa;#5eead4;#60a5fa" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#5eead4;#60a5fa;#a78bfa" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.3" r="0.45">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="0.95" r="0.4">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e2a4a" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="360" rx="22"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: .6s } .n3 { animation-delay: 1.2s } .n4 { animation-delay: 1.8s } .n5 { animation-delay: 2.4s }
+      @keyframes pulse { 0%,100% { opacity: .55; transform: scale(1) } 50% { opacity: 1; transform: scale(1.35) } }
+      .edge { stroke-dasharray: 6 8; animation: flow 2.4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -28 } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+      .dot { animation: live 1.6s ease-in-out infinite; }
+      @keyframes live { 0%,100% { opacity: 1 } 50% { opacity: .3 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)" opacity="0.45"/>
+    <rect width="1200" height="360" fill="url(#glow1)"/>
+    <rect width="1200" height="360" fill="url(#glow2)"/>
+
+    <!-- neural network -->
+    <g transform="translate(850 55)">
+      <g stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.4" fill="none">
+        <path class="edge" d="M20 40L160 20M20 40L160 125M20 40L160 230M20 160L160 20M20 160L160 125M20 160L160 230M20 270L160 125M20 270L160 230"/>
+        <path class="edge" d="M160 20L300 75M160 20L300 180M160 125L300 75M160 125L300 180M160 230L300 75M160 230L300 180"/>
+      </g>
+      <g fill="#5eead4"><circle class="node" cx="20" cy="40" r="7"/><circle class="node n2" cx="20" cy="160" r="7"/><circle class="node n3" cx="20" cy="270" r="7"/></g>
+      <g fill="#60a5fa"><circle class="node n4" cx="160" cy="20" r="8"/><circle class="node n5" cx="160" cy="125" r="8"/><circle class="node n2" cx="160" cy="230" r="8"/></g>
+      <g fill="#a78bfa"><circle class="node n3" cx="300" cy="75" r="9"/><circle class="node" cx="300" cy="180" r="9"/></g>
+    </g>
+
+    <!-- text -->
+    <g class="fade d1">
+      <rect x="70" y="58" width="236" height="34" rx="17" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.6"/>
+      <circle class="dot" cx="92" cy="75" r="5" fill="#34d399"/>
+      <text x="106" y="81" class="sans" font-size="15" font-weight="600" fill="#6ee7b7">Open to opportunities</text>
+    </g>
+    <text x="68" y="160" class="sans fade d2" font-size="66" font-weight="800" fill="url(#name)" letter-spacing="-1">Krunal Zinzuvadiya</text>
+    <text x="70" y="210" class="sans fade d3" font-size="27" font-weight="600" fill="#e2e8f0">AI/ML Engineer  ·  GenAI  ·  LLM Systems  ·  Agentic AI</text>
+    <g class="fade d4">
+      <text x="70" y="262" class="mono" font-size="18" fill="#94a3b8"><tspan fill="#5eead4">$</tspan> building production-ready intelligent systems for real-world impact<tspan class="cursor" fill="#5eead4">▍</tspan></text>
+      <text x="70" y="306" class="sans" font-size="16" fill="#8b9ab3">Associate AI Engineer @ ProductSquads   •   M.Sc. Data Science, Symbiosis   •   Pune, India</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="22" fill="none" stroke="#1f2b4d"/>
+</svg>

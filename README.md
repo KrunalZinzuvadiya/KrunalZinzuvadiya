@@ -1,68 +1,87 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Krunal%20Zinzuvadiya&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Scientist%20%E2%80%A2%20ML%20%26%20LLM%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="header" width="100%"/>
+  <img src="./assets/header.svg" alt="Krunal Zinzuvadiya — AI/ML Engineer" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/krunalzinzuvadiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://krunalzinzuvadiya.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1530?style=for-the-badge&logo=googlechrome&logoColor=5eead4" alt="Portfolio"/></a>
+  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-10b981?style=for-the-badge" alt="Open to opportunities"/>
+  <img src="https://komarev.com/ghpvc/?username=KrunalZinzuvadiya&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&multiline=false&width=640&height=45&lines=Turning+raw+data+into+decisions+%F0%9F%93%8A;Building+LLM-powered+apps+%F0%9F%A4%96;NLP+%E2%80%A2+Deep+Learning+%E2%80%A2+Reinforcement+Learning;Text+%E2%86%92+SQL%2C+Ideas+%E2%86%92+Products+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=5EEAD4&center=true&vCenter=true&width=720&height=40&lines=I+ship+GenAI+systems+to+production+%F0%9F%9A%80;LLM+workflows+%E2%80%A2+RAG+pipelines+%E2%80%A2+Agentic+AI;FastAPI+AI+services+that+scale+%E2%9A%A1;Turning+messy+data+into+business+decisions+%F0%9F%93%8A" alt="Typing SVG"/>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://krunalzinzuvadiya.github.io"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=36BCF7" alt="Portfolio"/></a>
-  <img src="https://img.shields.io/badge/📍_Pune,_India-203a43?style=for-the-badge" alt="Location"/>
-  <img src="https://komarev.com/ghpvc/?username=KrunalZinzuvadiya&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+---
+
+## 👋 About Me
+
+I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM workflows, RAG pipelines, agentic pipelines and the backend AI services that run them. I hold an **M.Sc. in Data Science & Spatial Analytics** from Symbiosis International University, and I've worked across product startups, AI labs and restaurant tech, taking models from notebook to production.
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
+**⚡ Recruiter snapshot**
+
+| | |
+|---|---|
+| 💼 **Current role** | Associate AI Engineer @ ProductSquads |
+| 🎯 **Target roles** | AI Engineer · ML Engineer · GenAI Engineer · Data Scientist |
+| 🧠 **Specialties** | LLMs · RAG · Agentic AI · NLP · Deep Learning |
+| 🎓 **Education** | M.Sc. Data Science, Symbiosis (2023–25) |
+| 📍 **Location** | Pune, India |
+
+</td>
+    <td valign="top" width="50%">
+
+**✅ What I bring to a team**
+
+- 🏗️ Ship LLM features end-to-end: prompt → pipeline → API → production
+- 🔎 Build **RAG** systems that ground answers in company data
+- 🤖 Design **agentic workflows** that automate multi-step tasks
+- ⚙️ Write clean **FastAPI** services ready for real traffic
+- 📈 Translate business questions into ML models and dashboards
+- 🤝 Communicate insights clearly to non-technical stakeholders
+
+</td>
+  </tr>
+</table>
 
 ---
 
-## 🧠 About Me
+## 💼 Experience
 
-```python
-class KrunalZinzuvadiya:
-    role       = "Data Scientist"
-    based_in   = "Pune, India 🇮🇳"
-    focus      = ["Machine Learning", "NLP", "Deep Learning", "LLM Applications"]
-    exploring  = ["Agentic AI", "RAG pipelines", "FastAPI backends"]
-    mindset    = "Hard-working, curious, and diligent — data first, always."
+| Role | Company | Period | Highlights |
+|---|---|---|---|
+| **Associate AI Engineer** | ProductSquads · Full-time | Oct 2025 – Present | Building and deploying production-grade GenAI systems: LLM workflows, agentic pipelines and backend AI services |
+| **AI/ML Engineer** | Advant AI Labs · Full-time | May 2025 – Oct 2025 | Developed LLM-based chatbot systems, RAG pipelines and FastAPI-based AI services for real-world use cases |
+| **Data Science Trainee** | Petpooja · Internship | Jan 2025 – May 2025 | Applied ML and data analytics to solve business problems in restaurant tech systems |
+| **Data Science Intern** | Canspirit AI · Internship | May 2024 – Nov 2024 | Delivered models and insights from real-world datasets for business stakeholders |
 
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something intelligent together. 🚀")
-```
+## 🎓 Education
 
-- 🔭 Building **LLM-powered tools** — natural language → SQL, AI blog generation
-- 🌱 Leveling up in **Deep Learning, Reinforcement Learning & MLOps**
-- 🤝 Open to **Data Science / ML roles** and interesting collaborations
-- ⚡ Fun fact: I taught an AI to play **Connect 4** with Temporal-Difference learning
+**M.Sc. Data Science & Spatial Analytics** — Symbiosis International University, Pune · *2023 – 2025*
+<br/><sub>Coursework & projects in Machine Learning, Deep Learning, GenAI, Spatial Analytics and Reinforcement Learning.</sub>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Core Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,flask&perline=6" alt="ML stack"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode&perline=6" alt="Data & tools"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,docker&perline=6" alt="Web stack"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,flask,mysql,postgres,git,github,vscode,ts&perline=12" alt="Tech stack"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cohere-39594D?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white"/>
-</p>
+| Area | Tools & Techniques |
+|---|---|
+| **GenAI & LLMs** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-6366f1?style=flat-square) ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-8b5cf6?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0ea5e9?style=flat-square) |
+| **Machine Learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Backend & Apps** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Data & BI** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
 
 ---
 
@@ -72,12 +91,12 @@ class KrunalZinzuvadiya:
   <tr>
     <td width="50%" valign="top">
       <h3>🗄️ <a href="https://github.com/KrunalZinzuvadiya/SQL-Query-Generator-using-LLM">SQL Query Generator</a></h3>
-      <p>Ask in plain English, get precise SQL. Uses Cohere's NLP models to translate natural-language questions into executable queries.</p>
+      <p><b>Problem:</b> business users can't write SQL.<br/><b>Solution:</b> ask in plain English, get precise SQL — powered by Cohere's NLP models.</p>
       <img src="https://img.shields.io/badge/LLM-Cohere-39594D?style=flat-square"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h3>✍️ <a href="https://github.com/KrunalZinzuvadiya/Blog-Generation-using-LLM">Blog Generation using LLM</a></h3>
-      <p>Generate full blog posts from a topic in seconds — a Streamlit app powered by Hugging Face language models.</p>
+      <p><b>Problem:</b> content writing is slow.<br/><b>Solution:</b> a Streamlit app that drafts full blog posts from a topic using Hugging Face LLMs.</p>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
     </td>
   </tr>
@@ -126,21 +145,13 @@ class KrunalZinzuvadiya:
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=KrunalZinzuvadiya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117" alt="GitHub stats"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrunalZinzuvadiya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrunalZinzuvadiya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1530" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrunalZinzuvadiya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1530" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=KrunalZinzuvadiya&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=KrunalZinzuvadiya&theme=tokyonight&hide_border=true&background=0d1530" alt="GitHub streak"/>
 </p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrunalZinzuvadiya&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph"/>
-</p>
-
----
-
-## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -152,17 +163,15 @@ class KrunalZinzuvadiya:
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Work Together
+
+I'm **open to AI/ML Engineer, GenAI Engineer and Data Scientist roles**. If you're hiring or want to collaborate, the fastest way to reach me is LinkedIn.
 
 <p align="center">
-  <a href="https://krunalzinzuvadiya.github.io"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=36BCF7"/></a>
-  <a href="https://github.com/KrunalZinzuvadiya"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/krunalzinzuvadiya/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://krunalzinzuvadiya.github.io"><img src="https://img.shields.io/badge/See_my_Portfolio-0d1530?style=for-the-badge&logo=googlechrome&logoColor=5eead4" alt="Portfolio"/></a>
 </p>
 
 <p align="center">
-  <i>"Without data, you're just another person with an opinion." — W. Edwards Deming</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101d3f,50:0d1530,100:070b1a&height=110&section=footer" width="100%" alt="footer"/>
 </p>
