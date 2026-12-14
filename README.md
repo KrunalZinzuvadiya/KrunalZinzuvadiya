@@ -20,7 +20,7 @@
 
 ## 👋 About Me
 
-I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM workflows, RAG pipelines, agentic pipelines and the backend AI services that run them. I hold an **M.Sc. in Data Science & Spatial Analytics** from Symbiosis International University, and I've worked across product startups, AI labs and restaurant tech, taking models from notebook to production.
+I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM workflows, RAG pipelines, agentic pipelines and the backend AI services that run them. I love taking models from notebook to production.
 
 <table>
   <tr>
@@ -33,7 +33,6 @@ I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM 
 | 💼 **Current role** | Associate AI Engineer @ ProductSquads |
 | 🎯 **Target roles** | AI Engineer · ML Engineer · GenAI Engineer · Data Scientist |
 | 🧠 **Specialties** | LLMs · RAG · Agentic AI · NLP · Deep Learning |
-| 🎓 **Education** | M.Sc. Data Science, Symbiosis (2023–25) |
 | 📍 **Location** | Pune, India |
 
 </td>
@@ -51,22 +50,6 @@ I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM 
 </td>
   </tr>
 </table>
-
----
-
-## 💼 Experience
-
-| Role | Company | Period | Highlights |
-|---|---|---|---|
-| **Associate AI Engineer** | ProductSquads · Full-time | Oct 2025 – Present | Building and deploying production-grade GenAI systems: LLM workflows, agentic pipelines and backend AI services |
-| **AI/ML Engineer** | Advant AI Labs · Full-time | May 2025 – Oct 2025 | Developed LLM-based chatbot systems, RAG pipelines and FastAPI-based AI services for real-world use cases |
-| **Data Science Trainee** | Petpooja · Internship | Jan 2025 – May 2025 | Applied ML and data analytics to solve business problems in restaurant tech systems |
-| **Data Science Intern** | Canspirit AI · Internship | May 2024 – Nov 2024 | Delivered models and insights from real-world datasets for business stakeholders |
-
-## 🎓 Education
-
-**M.Sc. Data Science & Spatial Analytics** — Symbiosis International University, Pune · *2023 – 2025*
-<br/><sub>Coursework & projects in Machine Learning, Deep Learning, GenAI, Spatial Analytics and Reinforcement Learning.</sub>
 
 ---
 
@@ -145,7 +128,7 @@ I'm an **AI/ML Engineer** who builds **production-grade GenAI systems** — LLM 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrunalZinzuvadiya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1530" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrunalZinzuvadiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1530" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrunalZinzuvadiya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1530" alt="Top languages"/>
 </p>
 
